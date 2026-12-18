@@ -1,0 +1,17 @@
+{
+  "name": "pro-career-pivot-skill-bridge",
+  "displayName": "Mapping Transferable Skills for a Structured Career Pivot (Lập bản đồ kỹ năng chuyển giao cho lộ trình chuyển ngành bài bản)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-career-pivot-skill-bridge",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Mapping Transferable Skills for a Structured Career Pivot | Lập bản đồ kỹ năng chuyển giao cho lộ trình chuyển ngành bài bản - Thiết kế kế hoạch chuyển hướng nghề nghiệp ít rủi ro bằng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-career-pivot-skill-bridge (Lập bản đồ kỹ năng chuyển giao cho lộ trình chuyển ngành bài bản) to my current task",
+    "Validate inputs and checklist for pro-career-pivot-skill-bridge"
+  ]
+}
